@@ -1,8 +1,7 @@
-from util.banco import criar_tabela
+# from util.aluno_cli import iniciar
 from util.aluno_gui import iniciar
 
-# 1. Cria o banco de dados e a tabela "alunos" (se já não existir)
-criar_tabela()
+if __name__ == "__main__":
+    iniciar()
 
-# 2. Inicia a janela do sistema
-iniciar()
+    
